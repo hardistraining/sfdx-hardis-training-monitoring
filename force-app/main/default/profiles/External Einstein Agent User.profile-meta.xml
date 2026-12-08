@@ -4154,6 +4154,10 @@
         <visibility>Hidden</visibility>
     </tabVisibilities>
     <tabVisibilities>
+        <tab>standard-AgentContextEngine</tab>
+        <visibility>DefaultOn</visibility>
+    </tabVisibilities>
+    <tabVisibilities>
         <tab>standard-AgentforceStudio</tab>
         <visibility>DefaultOn</visibility>
     </tabVisibilities>
