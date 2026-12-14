@@ -4813,7 +4813,7 @@
         ]
       },
       {
-        "text": "Case (20)",
+        "text": "Case (33)",
         "icon": "fa-solid fa-folder icon-blue",
         "a_attr": {
           "href": null
@@ -5620,7 +5620,7 @@
         ]
       },
       {
-        "text": "Contact (21)",
+        "text": "Contact (27)",
         "icon": "fa-solid fa-folder icon-blue",
         "a_attr": {
           "href": null
@@ -9496,7 +9496,7 @@
         ]
       },
       {
-        "text": "Lead (22)",
+        "text": "Lead (28)",
         "icon": "fa-solid fa-folder icon-blue",
         "a_attr": {
           "href": null
@@ -10981,7 +10981,7 @@
         ]
       },
       {
-        "text": "Opportunity (16)",
+        "text": "Opportunity (17)",
         "icon": "fa-solid fa-folder icon-blue",
         "a_attr": {
           "href": null
@@ -18751,7 +18751,7 @@
     ]
   },
   {
-    "text": "Tab Visibilities (259)",
+    "text": "Tab Visibilities (260)",
     "icon": "fa-solid fa-folder icon-blue",
     "a_attr": {
       "href": null
@@ -24708,6 +24708,29 @@
           {
             "text": "Visibility: DefaultOn",
             "icon": "fa-solid fa-eye icon-success",
+            "a_attr": {
+              "href": null
+            }
+          }
+        ]
+      },
+      {
+        "text": "Handover_Item__c",
+        "icon": "fa-solid fa-eye-slash icon-error",
+        "a_attr": {
+          "href": null
+        },
+        "children": [
+          {
+            "text": "Tab: Handover_Item__c",
+            "icon": "",
+            "a_attr": {
+              "href": null
+            }
+          },
+          {
+            "text": "Visibility: Hidden",
+            "icon": "fa-solid fa-eye-slash icon-error",
             "a_attr": {
               "href": null
             }
